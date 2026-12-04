@@ -77,7 +77,8 @@
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)"
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "logoimg": ""
       },
       "version": "1.0.0",
       "icon": "align_horizontal_center",
@@ -1227,7 +1228,7 @@
       "id": "g1in01",
       "desing": {
         "img": "insaat-ofis.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
         "name": {
           "tr": "Kalesu Yapı",
           "en": "Kalesu Yapi",
@@ -2746,7 +2747,7 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "accent": "var(--mx-site-primary, #2563eb)",
+        "accent": "var(--mx-site-primary, #b3410c)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
@@ -2892,7 +2893,7 @@
       "local": "body",
       "desing": {
         "img": "insaat-kat-plani.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
         "name": {
           "tr": "Daire tipleri",
           "en": "Unit types",
@@ -3180,82 +3181,100 @@
         },
         "yuvarlak": "20px",
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 78%, var(--mx-site-bg, #ffffff))",
+        "badge": {
+          "tr": "Tarihçe",
+          "en": "History",
+          "ar": "تاريخنا"
+        },
+        "title": {
+          "tr": "Kalesu Yapı’nın yolculuğu",
+          "en": "The Kalesu Yapi journey",
+          "ar": "مسيرة كاليسو يابي"
+        },
+        "description": {
+          "tr": "Küçük bir ekipten bölgenin konut ve ticari projelerini üstlenen bir firmaya.",
+          "en": "From a small team to a firm delivering residential and commercial projects in the region.",
+          "ar": "من فريق صغير إلى شركة تنفذ المشاريع السكنية والتجارية في المنطقة."
+        }
       },
       "data": [
         {
-          "etiket": "2008",
-          "baslik": {
+          "year": "2008",
+          "title": {
             "tr": "Kuruluş",
             "en": "Founding",
             "ar": "التأسيس"
           },
-          "metin": {
+          "text": {
             "tr": "Gaziantep’te üç mühendis ve küçük bir şantiye ekibiyle yola çıktık.",
             "en": "We started in Gaziantep with three engineers and a small site crew.",
             "ar": "انطلقنا في غازي عنتاب بثلاثة مهندسين وفريق موقع صغير."
           }
         },
         {
-          "etiket": "2012",
-          "baslik": {
+          "year": "2012",
+          "title": {
             "tr": "İlk konut sitesi",
             "en": "First housing complex",
             "ar": "أول مجمع سكني"
           },
-          "metin": {
+          "text": {
             "tr": "120 daireli ilk konut sitemizi sözleşmedeki tarihte teslim ettik.",
             "en": "We delivered our first 120-unit housing complex on the contractual date.",
             "ar": "سلّمنا أول مجمع سكني لدينا من 120 شقة في الموعد التعاقدي."
           }
         },
         {
-          "etiket": "2016",
-          "baslik": {
+          "year": "2016",
+          "title": {
             "tr": "Ticari yapılar",
             "en": "Commercial buildings",
             "ar": "المباني التجارية"
           },
-          "metin": {
+          "text": {
             "tr": "İş merkezi ve çarşı projeleriyle ticari yapı alanına girdik.",
             "en": "We entered commercial construction with business-centre and bazaar projects.",
             "ar": "دخلنا مجال البناء التجاري بمشاريع مراكز أعمال وأسواق."
           }
         },
         {
-          "etiket": "2020",
-          "baslik": {
+          "year": "2020",
+          "title": {
             "tr": "Belgelendirme",
             "en": "Certification",
             "ar": "الحصول على الشهادات"
           },
-          "metin": {
+          "text": {
             "tr": "Kalite, çevre ve iş güvenliği yönetim sistemlerini belgelendirdik.",
             "en": "We certified our quality, environmental and safety management systems.",
             "ar": "حصلنا على شهادات أنظمة إدارة الجودة والبيئة والسلامة."
           }
         },
         {
-          "etiket": "2024",
-          "baslik": {
+          "year": "2024",
+          "title": {
             "tr": "Şeffaf ilerleme",
             "en": "Transparent progress",
             "ar": "التقدّم الشفاف"
           },
-          "metin": {
+          "text": {
             "tr": "Müşterilerimize aşama aşama ilerleme görselleri sunmaya başladık.",
             "en": "We began giving customers stage-by-stage progress images.",
             "ar": "بدأنا بتزويد عملائنا بصور تقدّم مرحلة بمرحلة."
           }
         },
         {
-          "etiket": "2026",
-          "baslik": {
+          "year": "2026",
+          "title": {
             "tr": "Bugün",
             "en": "Today",
             "ar": "اليوم"
           },
-          "metin": {
+          "text": {
             "tr": "Üç ilçede devam eden projelerimizle büyümeyi sürdürüyoruz.",
             "en": "We keep growing with ongoing projects in three districts.",
             "ar": "نواصل النمو بمشاريع جارية في ثلاث مناطق."
